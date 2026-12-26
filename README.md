@@ -86,5 +86,8 @@ The dashboard revealed the following insights:
      -	Kaduna recorded a higher store sales quantity than online sales.
      -	Lagos recorded the highest online sales quantity among the regions displayed.
      -	The comparison helps identify regional differences in customer purchasing channels.
+
+   ## Dashboard
+   
      
 
