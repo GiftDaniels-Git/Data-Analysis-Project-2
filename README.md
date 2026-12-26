@@ -91,6 +91,13 @@ The dashboard revealed the following insights:
    <img width="982" height="551" alt="Screenshot (368)" src="https://github.com/user-attachments/assets/97637fb0-d52e-4823-baab-7ca4d80f6247" />
 
 ## Dataset Used
-<a href="https://github.com/GiftDaniels-Git/Data-Analysis-Project-2/blob/main/README.md">PowerBIdata</a>
+<a href="https://github.com/GiftDaniels-Git/Data-Analysis-Project-2/blob/main/sales_dataset.xlsx">PowerBIdata</a>
+
+## Final Conclusion
+The Sales Performance Dashboard provides valuable insights into business operations by transforming raw sales data into meaningful visual information.
+The analysis highlights the importance of monitoring product performance, customer purchasing patterns, payment preferences, regional profitability, and sales channels.
+The findings show that Furniture is the leading product category by sales amount, Ibadan generates the highest regional profit, and cash remains the leading payment method.
+Overall, this project demonstrates how Power BI can be used to analyze sales data, identify business trends, monitor key performance indicators, and support informed, data-driven decision-making.
+
 
 
